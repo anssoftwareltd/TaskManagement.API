@@ -29,12 +29,9 @@ builder.Services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
 builder.Services.AddScoped<ITokenService, TokenService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IUserService, UserService>();
-// Program.cs
 builder.Services.AddScoped<ITaskService, TaskService>();
-//builder.Services.AddScoped<ITaskRepository, TaskRepository>();
+
 builder.Services.AddScoped<ITaskTypeRepository, TaskTypeRepository>();
-//builder.Services.AddScoped<ITaskStatusRepository, TaskStatusRepository>();
-//builder.Services.AddScoped<ITaskPriorityRepository, TaskPriorityRepository>();
 
 // 5. JWT Authentication
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
