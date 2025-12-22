@@ -1,5 +1,4 @@
-﻿// UserService.cs
-using AutoMapper;
+﻿using AutoMapper;
 using Microsoft.Extensions.Logging;
 using System.Security.Cryptography;
 using System.Text;
@@ -166,11 +165,6 @@ namespace TaskManagement.Business.Services
                 throw;
             }
         }
-
-        //public async Task<bool> UserExistsAsync(int id)
-        //{
-        //    return await _unitOfWork.Users.ExistsAsync(id);
-        //}
 
         public async Task<bool> UserExistsByEmailAsync(string email)
         {

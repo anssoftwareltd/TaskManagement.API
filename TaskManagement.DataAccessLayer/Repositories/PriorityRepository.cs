@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using TaskManagement.DataAccessLayer.Entities;
 using TaskManagement.DataAccessLayer.Data;
+using TaskManagement.DataAccessLayer.Entities;
 
 
 

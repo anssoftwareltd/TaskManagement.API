@@ -2,9 +2,9 @@
 using Microsoft.Extensions.Logging;
 using System.Security.Cryptography;
 using System.Text;
+using TaskManagement.Business.DTOs;
 using TaskManagement.DataAccessLayer.Entities;
 using TaskManagement.DataAccessLayer.Interfaces;
-using TaskManagement.Business.DTOs;
 
 namespace TaskManagement.Business.Services
 {
@@ -27,7 +27,7 @@ namespace TaskManagement.Business.Services
             _logger = logger;
         }
 
-        public async Task<User> AuthenticateAsync(string email, string password)
+        public async Task<User?> AuthenticateAsync(string email, string password)
         {
             var user = await _unitOfWork.Users.GetByEmailAsync(email);
 
@@ -82,4 +82,3 @@ namespace TaskManagement.Business.Services
         }
     }
 }
-

@@ -1,5 +1,4 @@
-﻿// TaskService.cs
-using AutoMapper;
+﻿using AutoMapper;
 using Microsoft.Extensions.Logging;
 using TaskManagement.Business.DTOs;
 using TaskManagement.DataAccessLayer.Entities;
@@ -69,27 +68,7 @@ public class TaskService : ITaskService
     {
         try
         {
-            // Validate references exist
-            //if (!await _unitOfWork.TaskTypes.ExistsAsync(createTaskDto.TypeId))
-            //{
-            //    throw new ApplicationException($"Task type with id {createTaskDto.TypeId} not found");
-            //}
-
-            //if (!await _unitOfWork.TaskStatuses.ExistsAsync(createTaskDto.StatusId))
-            //{
-            //    throw new ApplicationException($"Task status with id {createTaskDto.StatusId} not found");
-            //}
-
-            //if (!await _unitOfWork.TaskPriorities.ExistsAsync(createTaskDto.PriorityId))
-            //{
-            //    throw new ApplicationException($"Task priority with id {createTaskDto.PriorityId} not found");
-            //}
-
-            //if (createTaskDto.AssignedTo.HasValue &&
-            //    !await _unitOfWork.Users.ExistsAsync(createTaskDto.AssignedTo.Value))
-            //{
-            //    throw new ApplicationException($"Assigned user with id {createTaskDto.AssignedTo} not found");
-            //}
+ 
 
             // Map DTO to entity
             var task = _mapper.Map<TaskItem>(createTaskDto);
@@ -137,28 +116,6 @@ public class TaskService : ITaskService
                 _logger.LogWarning($"User {userId} is not authorized to update task {id}");
                 return null;
             }
-
-            // Validate references exist
-            //if (!await _unitOfWork.TaskTypes.ExistsAsync(updateTaskDto.TypeId))
-            //{
-            //    throw new ApplicationException($"Task type with id {updateTaskDto.TypeId} not found");
-            //}
-
-            //if (!await _unitOfWork.TaskStatuses.ExistsAsync(updateTaskDto.StatusId))
-            //{
-            //    throw new ApplicationException($"Task status with id {updateTaskDto.StatusId} not found");
-            //}
-
-            //if (!await _unitOfWork.TaskPriorities.ExistsAsync(updateTaskDto.PriorityId))
-            //{
-            //    throw new ApplicationException($"Task priority with id {updateTaskDto.PriorityId} not found");
-            //}
-
-            //if (updateTaskDto.AssignedTo &&
-            //    !await _unitOfWork.Users.ExistsAsync(updateTaskDto.AssignedTo))
-            //{
-            //    throw new ApplicationException($"Assigned user with id {updateTaskDto.AssignedTo} not found");
-            //}
 
             // Update properties
             task.Name = updateTaskDto.Name;

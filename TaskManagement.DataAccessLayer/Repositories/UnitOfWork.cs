@@ -1,6 +1,6 @@
 ﻿// TaskManagement.DataAccessLayer/Repositories/UnitOfWork.cs
-using TaskManagement.DataAccessLayer.Interfaces;
 using TaskManagement.DataAccessLayer.Data;
+using TaskManagement.DataAccessLayer.Interfaces;
 
 namespace TaskManagement.DataAccessLayer.Repositories
 {

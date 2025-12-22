@@ -18,7 +18,7 @@ namespace TaskManagement.DataAccessLayer.Entities
         [Required]
         [EmailAddress]
         [StringLength(100)]
-        public string Email { get; set; }
+        public string Email { get; set; } = string.Empty;
 
         [Phone]
         [StringLength(20)]

@@ -1,8 +1,8 @@
 ﻿// TaskManagement.DataAccessLayer/Repositories/MasterDataRepositories.cs
 using Microsoft.EntityFrameworkCore;
+using TaskManagement.DataAccessLayer.Data;
 using TaskManagement.DataAccessLayer.Entities;
 using TaskManagement.DataAccessLayer.Interfaces;
-using TaskManagement.DataAccessLayer.Data;
 
 namespace TaskManagement.DataAccessLayer.Repositories
 {
@@ -28,5 +28,5 @@ namespace TaskManagement.DataAccessLayer.Repositories
     }
 
 
-  
+
 }

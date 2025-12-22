@@ -2,12 +2,10 @@
 using AutoMapper;
 using Microsoft.Extensions.Logging;
 using Moq;
-using System.Text;
 using TaskManagement.Business.DTOs;
 using TaskManagement.Business.Services;
 using TaskManagement.DataAccessLayer.Entities;
 using TaskManagement.DataAccessLayer.Interfaces;
-using Xunit;
 
 namespace TaskManagement.Business.Tests.Services
 {

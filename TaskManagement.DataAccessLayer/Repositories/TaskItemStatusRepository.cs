@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using TaskManagement.DataAccessLayer.Data;
 using TaskManagement.DataAccessLayer.Entities;
 using TaskManagement.DataAccessLayer.Interfaces;
-using TaskManagement.DataAccessLayer.Data;
 using TaskManagement.DataAccessLayer.Repositories;
 
 public class TaskItemStatusRepository : Repository<TaskItemStatus>, ITaskItemStatusRepository

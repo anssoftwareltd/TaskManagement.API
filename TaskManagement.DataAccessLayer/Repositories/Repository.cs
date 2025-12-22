@@ -1,8 +1,8 @@
 ﻿// TaskManagement.DataAccessLayer/Repositories/Repository.cs
 using Microsoft.EntityFrameworkCore;
 using System.Linq.Expressions;
-using TaskManagement.DataAccessLayer.Interfaces;
 using TaskManagement.DataAccessLayer.Data;
+using TaskManagement.DataAccessLayer.Interfaces;
 
 namespace TaskManagement.DataAccessLayer.Repositories
 {
